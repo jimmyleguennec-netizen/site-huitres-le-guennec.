@@ -2832,6 +2832,23 @@ main > section:last-of-type {
   }
   .hero-ctas { justify-content: center; }
   .hero-ctas .btn { flex: 1 1 auto; max-width: 300px; justify-content: center; }
+
+  /* Pilule "Où nous trouver" : sortie du bloc texte, placée dans l'espace
+     vide entre le header et le logo (le haut du Hero, en dessous du header
+     fixe de 84px, au-dessus du logo qui démarre plus bas).
+     Sélecteur par id : la classe .reveal (animation d'entrée) applique sa
+     propre transform avec une spécificité plus forte (.js .reveal.is-visible,
+     3 classes) qui écraserait un simple ".hero-market-pill". */
+  #hero-market-pill {
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+    margin: 0;
+    width: max-content;
+    max-width: calc(100% - 2 * var(--space-md));
+  }
 }
 @media (max-width: 480px) {
   .btn { white-space: normal; text-align: center; }

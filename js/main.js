@@ -43,9 +43,9 @@
       { day: 2, lieu: "Chantier", start: "8h30", end: "18h" },
       { day: 3, lieu: "Chantier", start: "8h30", end: "18h" },
       { day: 4, lieu: "Marché de Crac'h", start: "7h30", end: "13h" },
-      { day: 5, lieu: "Marché de Ploërmel", start: "8h30", end: "13h" },
-      { day: 6, lieu: "Marché de Rennes", start: "8h30", end: "13h" },
-      { day: 0, lieu: "Marchés de Pluneret & Saint-Avé", start: "8h30", end: "13h" }
+      { day: 5, lieu: "Marché de Ploërmel", start: "7h00", end: "13h" },
+      { day: 6, lieu: "Marché de Rennes", start: "5h00", end: "13h30" },
+      { day: 0, lieu: "Marchés de Pluneret & Saint-Avé", start: "7h00", end: "13h" }
     ];
     function heureToMinutes(str) {
       var m = str.match(/(\d{1,2})h(\d{2})?/);

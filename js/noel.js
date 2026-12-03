@@ -1,8 +1,12 @@
-/* Décoration de Noël — s'affiche du 1er décembre 2026 au 1er janvier 2027 inclus.
+/* Décoration de Noël — s'affiche du 1er décembre 2026 au 3 janvier 2027 inclus.
    Pour la retirer : supprimer ce fichier, css/noel.css et leurs deux lignes dans les pages. */
 (function () {
   var now = new Date();
-  if (now < new Date(2026, 11, 1) || now >= new Date(2027, 0, 2)) return;
+  if (now < new Date(2026, 11, 1) || now >= new Date(2027, 0, 4)) {
+    var vieux = document.querySelector("#accueil .noel-voeux");
+    if (vieux) { vieux.remove(); document.getElementById("accueil").classList.remove("noel-hero"); }
+    return;
+  }
   function el(tag, cls, parent) {
     var e = document.createElement(tag);
     e.className = cls;
@@ -13,10 +17,6 @@
   var texte = hero && hero.querySelector(".hero-text-block");
   if (texte) {
     hero.classList.add("noel-hero");
-    var titre = el("img", "noel-voeux");
-    titre.src = "/img/joyeuses-fetes.webp?v=4";
-    titre.alt = "Joyeuses Fêtes";
-    texte.insertBefore(titre, texte.querySelector("h1"));
     el("div", "noel-paysage", hero).setAttribute("aria-hidden", "true");
   }
   if (texte) {

@@ -1941,7 +1941,7 @@ table.calibre-table tr:last-child td { border-bottom: none; }
 
 /* ---------- Événements ---------- */
 .evenements-section {
-  background-image: linear-gradient(rgba(13, 24, 38, 0.85), rgba(13, 24, 38, 0.85)), url('../img/evenements-buffet.jpg');
+  background-image: linear-gradient(rgba(13, 24, 38, 0.85), rgba(13, 24, 38, 0.85)), url('../img/evenements-buffet-opt.webp');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -3011,3 +3011,6 @@ main > section:last-of-type {
   .hero { align-items: center; }
   .hero-inner { padding-block: 9.5rem 4.5rem; }
 }
+
+/* contraste des surtitres sur fond clair */
+.bg-cream .eyebrow, .bg-white .eyebrow { color: #75591F; }

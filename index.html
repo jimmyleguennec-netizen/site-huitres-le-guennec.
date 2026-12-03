@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="tB6l-SqhukYmrdWB9x6UYOI8P5B4YPythhNkaQeLWqQ" />
-<title>Huîtres Le Guennec | Vente Directe - Ostréiculteur à Crac'h (56)</title>
-<meta name="description" content="Producteur d'huîtres en Bretagne Sud. Vente directe au chantier à Crac'h (56) et sur nos marchés locaux (Saint-Avé, Ploërmel, Vannes...).">
+<title>Huîtres de Noël en direct du producteur | Le Guennec, Crac'h (56)</title>
+<meta name="description" content="Huîtres pour Noël et le Nouvel An, en direct du producteur : chantier à Crac'h et marchés de Ploërmel, Rennes, Pluneret et Saint-Avé.">
 <meta name="keywords" content="huîtres le guennec, huitres le guennec, huitres saint ave, huitres rennes, huitres ploermel, huitres crach, huitres pluneret, huitres vannes, huitres bretagne, vente directe huitres, coquillages golfe du morbihan">
 <meta property="og:title" content="Huîtres Le Guennec | Huîtres de Bretagne Sud &amp; Coquillages en Direct">
 <meta property="og:description" content="Producteur d'huîtres de Bretagne Sud à Crac'h, Golfe du Morbihan. Vente directe de coquillages sur nos marchés et au chantier, depuis quatre générations.">
@@ -26,9 +26,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-<link rel="stylesheet" href="css/style.css?v=200">
-<link rel="stylesheet" href="/css/noel.css?v=7">
-<script src="/js/noel.js?v=7" defer></script>
+<link rel="stylesheet" href="css/style.css?v=201">
+<link rel="stylesheet" href="/css/noel.css?v=8">
+<script src="/js/noel.js?v=8" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -54,6 +54,10 @@
     "latitude": 47.600882594086414,
     "longitude": -3.0213585232685882
   },
+  "specialOpeningHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "validFrom": "2026-12-25", "validThrough": "2026-12-25", "opens": "00:00", "closes": "00:00"},
+    {"@type": "OpeningHoursSpecification", "validFrom": "2027-01-01", "validThrough": "2027-01-01", "opens": "00:00", "closes": "00:00"}
+  ],
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
@@ -94,11 +98,11 @@
     </div>
     <a href="/" class="brand-center" aria-label="Accueil — Huîtres &amp; Coquillages Le Guennec">
       <img class="logo-white" src="img/logo-blanc.png" width="600" height="595" alt="" aria-hidden="true">
-      <img class="logo-color" src="img/logo.png" width="600" height="595" alt="" aria-hidden="true">
+      <img class="logo-color" src="img/logo-opt.webp" width="600" height="595" alt="" aria-hidden="true">
     </a>
     <div class="header-actions">
       <div class="call-menu" id="call-menu">
-        <button type="button" class="btn btn-primary header-cta" id="call-menu-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="call-menu-panel">
+        <button type="button" class="btn btn-primary header-cta" id="call-menu-toggle" aria-label="Appeler ou commander" aria-haspopup="true" aria-expanded="false" aria-controls="call-menu-panel">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           <span>Appeler / Commander</span>
         </button>
@@ -139,7 +143,7 @@
 <main id="main">
 
   <!-- ============ HERO ============ -->
-  <section class="hero" id="accueil">
+  <section class="hero noel-hero" id="accueil">
     <div class="hero-media">
       <picture>
         <source type="image/webp" srcset="img/hero-640w.webp 640w, img/hero-960w.webp 960w, img/hero-1280w.webp 1280w, img/hero-1920w.webp 1920w, img/hero-2600w.webp 2600w" sizes="100vw">
@@ -150,6 +154,7 @@
       <div class="hero-text-block">
         <img class="hero-mobile-logo reveal" src="img/logo-blanc.png" width="600" height="595" alt="" aria-hidden="true">
         <p class="eyebrow reveal">Huîtres &amp; Coquillages Le Guennec</p>
+        <img class="noel-voeux" src="/img/joyeuses-fetes-480.webp" width="480" height="300" alt="Joyeuses Fêtes" fetchpriority="high">
         <h1 class="reveal">Huîtres de Bretagne Sud, vendues en direct depuis 1930</h1>
         <p class="tagline reveal">Un savoir-faire transmis depuis quatre générations — un lien direct avec nos clients, sur les marchés.</p>
         <div class="hero-market-wrap">
@@ -186,7 +191,7 @@
           <h2>Une entreprise familiale, quatre générations d'ostréiculteurs</h2>
         </div>
         <div class="histoire-media reveal">
-          <img src="img/camionnette-huitres-vintage.jpg" width="744" height="930" loading="lazy" decoding="async" alt="Ancienne camionnette « Huîtres » de la famille Le Guennec, garée à Crac'h">
+          <img src="img/camionnette-huitres-vintage-opt.webp" width="744" height="930" loading="lazy" decoding="async" alt="Ancienne camionnette « Huîtres » de la famille Le Guennec, garée à Crac'h">
         </div>
         <div class="histoire-teaser">
           <p>SARL Huîtres &amp; Coquillages Le Guennec est une entreprise familiale basée à Crac'h, en Bretagne Sud. Depuis 1930, notre savoir-faire ostréicole familial se transmet sur quatre générations. Nous perpétuons la tradition ostréicole avec passion, dans le respect du cycle naturel des coquillages et de la mer.</p>
@@ -209,7 +214,7 @@
       </div>
 
       <div class="production-banner reveal">
-        <img src="img/parc-saint-philibert.jpg" width="2000" height="1500" loading="lazy" decoding="async" alt="Parcs ostréicoles à Saint-Philibert, ciel dégagé à contre-jour sur les tables à marée basse">
+        <img src="img/parc-saint-philibert-opt.webp" width="2000" height="1500" loading="lazy" decoding="async" alt="Parcs ostréicoles à Saint-Philibert, ciel dégagé à contre-jour sur les tables à marée basse">
         <div class="production-banner-text">
           <h3>7 hectares de parcs ostréicoles</h3>
           <p>Saint-Philibert, La Trinité-sur-Mer et Arradon — au cœur de la Baie de Quiberon et du Golfe du Morbihan.</p>
@@ -219,7 +224,7 @@
       <div class="site-cards reveal">
         <div class="site-card">
           <div class="site-card-media">
-            <img src="img/casier.jpg" width="1942" height="810" loading="lazy" decoding="async" alt="Huîtres spéciales en casier australien à Saint-Philibert, en Baie de Quiberon">
+            <img src="img/casier-opt.webp" width="1942" height="810" loading="lazy" decoding="async" alt="Huîtres spéciales en casier australien à Saint-Philibert, en Baie de Quiberon">
           </div>
           <div class="site-card-body">
             <h3>Baie de Quiberon — Saint-Philibert</h3>
@@ -228,7 +233,7 @@
         </div>
         <div class="site-card">
           <div class="site-card-media">
-            <img src="img/parc-trinite.jpg" width="1672" height="941" loading="lazy" decoding="async" alt="Parc ostréicole à marée basse à La Trinité-sur-Mer, Baie de Quiberon">
+            <img src="img/parc-trinite-opt.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Parc ostréicole à marée basse à La Trinité-sur-Mer, Baie de Quiberon">
           </div>
           <div class="site-card-body">
             <h3>Baie de Quiberon — La Trinité-sur-Mer</h3>
@@ -237,7 +242,7 @@
         </div>
         <div class="site-card">
           <div class="site-card-media">
-            <img src="img/ile-irus-arradon.jpg" width="1536" height="1024" loading="lazy" decoding="async" alt="Vue aérienne de l'île d'Irus à Arradon, Golfe du Morbihan">
+            <img src="img/ile-irus-arradon-opt.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Vue aérienne de l'île d'Irus à Arradon, Golfe du Morbihan">
           </div>
           <div class="site-card-body">
             <h3>Golfe du Morbihan — Arradon</h3>
@@ -585,6 +590,6 @@
 </a>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-<script src="js/main.js?v=199"></script>
+<script src="js/main.js?v=200"></script>
 </body>
 </html>

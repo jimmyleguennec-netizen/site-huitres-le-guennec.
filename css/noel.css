@@ -1,0 +1,18 @@
+/* Décoration de Noël (voir js/noel.js) */
+.noel-guirlande { position: absolute; top: 100%; left: 0; right: 0; display: flex; justify-content: space-between; gap: 18px; overflow: hidden; height: 22px; pointer-events: none; border-top: 1px solid #AC8B3F; }
+.noel-guirlande i { flex: 0 0 8px; height: 11px; margin-top: 3px; border-radius: 50%; background: #E4CE95; box-shadow: 0 0 9px 3px rgba(228,206,149,.7); animation: noel-lueur 2.4s ease-in-out infinite; }
+.noel-guirlande i:nth-child(even) { margin-top: 8px; background: #FFFDF9; }
+.noel-neige { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 40; }
+.noel-neige i { position: absolute; top: -10px; border-radius: 50%; background: #fff; opacity: .75; box-shadow: 0 0 4px rgba(51,100,137,.5); animation: noel-chute linear infinite; }
+.noel-bandeau { position: fixed; left: 50%; bottom: 88px; transform: translateX(-50%); width: min(94%, 480px); display: flex; align-items: center; gap: 10px; padding: 10px 12px 10px 16px; background: #12303F; color: #FBF8F1; border: 1px solid #C6A557; border-radius: 14px; box-shadow: 0 12px 32px -8px rgba(0,0,0,.45); z-index: 50; font-size: .8rem; line-height: 1.35; }
+.noel-bandeau p { flex: 1; margin: 0; }
+.noel-bandeau strong { display: block; color: #E4CE95; font-family: "Playfair Display", Georgia, serif; font-size: .95rem; }
+.noel-bandeau a { background: #c9974f; color: #12303F; font-weight: 700; padding: 9px 16px; border-radius: 999px; }
+.noel-bandeau button { background: none; border: 0; color: #FBF8F1; font-size: 1.4rem; padding: 4px 6px; }
+@keyframes noel-lueur { 50% { opacity: .4; } }
+@keyframes noel-chute { to { transform: translate(30px, 105vh); } }
+@media (prefers-reduced-motion: reduce) { .noel-neige { display: none; } }
+@media print { .noel-neige, .noel-bandeau, .noel-guirlande { display: none; } }
+.noel-voeux { display: block; width: min(68%, 300px); height: auto; margin: 0 auto 1rem; filter: drop-shadow(0 2px 8px rgba(0,0,0,.5)); }
+.noel-bandeau:not(.visible) { display: none; }
+.noel-voeux ~ .hero-mobile-logo { display: none; }

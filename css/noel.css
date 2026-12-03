@@ -37,3 +37,8 @@
 .fetes-appel { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 55; justify-content: center; }
 @media (min-width: 800px) { .fetes-appel { display: none; } }
 @media (max-width: 799px) { .page-fetes { padding-bottom: 80px; } .page-fetes .noel-bandeau, .page-fetes .google-float-badge { display: none; } .page-fetes .back-to-top { bottom: 90px; } }
+.noel-actions a:nth-child(2) { background: #c9974f; color: #12303F; }
+.fetes-duo { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+div.fetes-appel { display: flex; gap: 8px; }
+div.fetes-appel .btn { flex: 1; justify-content: center; padding-left: .5rem; padding-right: .5rem; }
+@media (min-width: 800px) { div.fetes-appel { display: none; } }

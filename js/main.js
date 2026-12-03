@@ -42,7 +42,7 @@
       { day: 1, lieu: "Chantier", start: "8h30", end: "18h" },
       { day: 2, lieu: "Chantier", start: "8h30", end: "18h" },
       { day: 3, lieu: "Chantier", start: "8h30", end: "18h" },
-      { day: 4, lieu: "Marché de Crac'h", start: "8h30", end: "13h" },
+      { day: 4, lieu: "Marché de Crac'h", start: "7h30", end: "13h" },
       { day: 5, lieu: "Marché de Ploërmel", start: "8h30", end: "13h" },
       { day: 6, lieu: "Marché de Rennes", start: "8h30", end: "13h" },
       { day: 0, lieu: "Marchés de Pluneret & Saint-Avé", start: "8h30", end: "13h" }
@@ -53,7 +53,7 @@
     }
     var parisNow = getParisNow();
     /* Dates particulières des fêtes (remplacent la grille hebdomadaire). */
-    var veille = { lieu: "Marchés des fêtes (voir nos dates)", start: "8h30", end: "13h" };
+    var veille = { lieu: "Marchés des fêtes (voir nos dates)", start: "7h00", end: "16h" };
     var exceptions = { "2026-12-24": veille, "2026-12-31": veille, "2026-12-25": null, "2027-01-01": null };
     function creneau(offset) {
       var cle = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date(Date.now() + offset * 86400000));

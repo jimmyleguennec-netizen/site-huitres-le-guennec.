@@ -21,3 +21,12 @@
 .noel-paysage { position: absolute; left: 0; bottom: -1px; right: 0; height: var(--noel-h); background: url("/img/paysage-fetes.webp?v=4") repeat-x left calc(50vw - var(--noel-h) * 3.58) bottom / auto 100%; z-index: 1; pointer-events: none; }
 .noel-hero .hero-inner { position: relative; z-index: 2; }
 .noel-hero .scroll-cue { display: none; }
+.fetes-texte { max-width: 760px; text-align: center; }
+.fetes-texte h2 { margin-bottom: 1rem; }
+.fetes-texte h3 { margin-top: 2rem; }
+.fetes-texte p { margin-bottom: .9rem; }
+.fetes-texte .eyebrow { justify-content: center; }
+.fetes-dates li { padding: 1rem; margin-bottom: .75rem; border: 1px solid #C6A557; border-radius: 14px; }
+.fetes-texte .btn { margin: .25rem; }
+.noel-voeux + h1 { margin-top: 0; }
+.presse-hero-inner > .noel-voeux { width: min(55%, 240px); margin-top: 2.5rem; }

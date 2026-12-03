@@ -19,6 +19,11 @@
     texte.insertBefore(titre, texte.querySelector("h1"));
     el("div", "noel-paysage", hero).setAttribute("aria-hidden", "true");
   }
+  if (texte) {
+    var lien = el("a", "btn btn-primary noel-lien", texte.querySelector(".hero-ctas"));
+    lien.href = "/fetes";
+    lien.textContent = "Nos dates des fêtes";
+  }
   var header = document.getElementById("site-header");
   if (header) {
     var g = el("div", "noel-guirlande", header);
@@ -37,7 +42,7 @@
   var b = el("aside", "noel-bandeau", document.body);
   b.setAttribute("aria-label", "Commandes pour les fêtes");
   b.innerHTML = '<p><strong>✦ Fêtes de fin d’année ✦</strong>Pensez à commander vos huîtres</p>' +
-    '<a href="tel:0661737423">Appeler</a><button type="button" aria-label="Fermer">×</button>';
+    '<a href="/fetes">Nos dates</a><button type="button" aria-label="Fermer">×</button>';
   function montrer() { b.classList.toggle("visible", window.scrollY > 300); }
   window.addEventListener("scroll", montrer, { passive: true });
   montrer();

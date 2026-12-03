@@ -85,6 +85,26 @@
     }
   }
 
+  /* Messages des fêtes dans l'encart d'accueil */
+  (function () {
+    var t = document.getElementById("hero-market-text");
+    if (!t) return;
+    var cle = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date());
+    var suite = document.getElementById("hero-market-next");
+    if (cle === "2026-12-24" || cle === "2026-12-31") {
+      t.textContent = "Aujourd'hui : marchés des fêtes";
+      if (suite) { suite.textContent = "Crac'h 7h30-13h · Ploërmel 7h-13h · Saint-Avé et Pluneret 7h-16h"; suite.hidden = false; }
+    } else if (cle === "2026-12-25" || cle === "2027-01-01") {
+      t.textContent = "Fermé aujourd'hui, " + (cle === "2026-12-25" ? "25 décembre 2026" : "1er janvier 2027");
+    }
+    if (cle >= "2026-12-01" && cle <= "2027-01-03") {
+      var p = document.createElement("p");
+      p.className = "hero-market-line noel-actions";
+      p.innerHTML = '<a href="tel:0661737423">Appeler : 06 61 73 74 23</a> <a href="/fetes">Dates des fêtes</a>';
+      document.getElementById("hero-market-pill").appendChild(p);
+    }
+  })();
+
   /* ---------- En-tête : fond au scroll ---------- */
   // Hysteresis (seuils différents pour activer/désactiver) pour éviter
   // que le header ne clignote quand le scroll oscille autour d'un seuil unique.

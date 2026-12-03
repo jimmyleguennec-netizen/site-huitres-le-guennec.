@@ -9,14 +9,15 @@
     if (parent) parent.appendChild(e);
     return e;
   }
-  var hero = document.querySelector("#accueil .hero-text-block");
-  if (hero) {
-    var img = document.createElement("img");
-    img.className = "noel-voeux";
-    img.src = "/img/joyeuses-fetes.webp";
-    img.width = 900; img.height = 744;
-    img.alt = "Joyeuses Fêtes";
-    hero.insertBefore(img, hero.firstChild);
+  var hero = document.getElementById("accueil");
+  var texte = hero && hero.querySelector(".hero-text-block");
+  if (texte) {
+    hero.classList.add("noel-hero");
+    var titre = el("img", "noel-voeux");
+    titre.src = "/img/joyeuses-fetes.webp?v=4";
+    titre.alt = "Joyeuses Fêtes";
+    texte.insertBefore(titre, texte.querySelector("h1"));
+    el("div", "noel-paysage", hero).setAttribute("aria-hidden", "true");
   }
   var header = document.getElementById("site-header");
   if (header) {

@@ -13,6 +13,11 @@
 @keyframes noel-chute { to { transform: translate(30px, 105vh); } }
 @media (prefers-reduced-motion: reduce) { .noel-neige { display: none; } }
 @media print { .noel-neige, .noel-bandeau, .noel-guirlande { display: none; } }
-.noel-voeux { display: block; width: min(68%, 300px); height: auto; margin: 0 auto 1rem; filter: drop-shadow(0 2px 8px rgba(0,0,0,.5)); }
+.noel-voeux { display: block; width: min(62%, 270px); height: auto; margin: 0 auto .75rem; filter: drop-shadow(0 2px 10px rgba(0,0,0,.45)); }
 .noel-bandeau:not(.visible) { display: none; }
-.noel-voeux ~ .hero-mobile-logo { display: none; }
+.noel-voeux ~ .eyebrow, .noel-hero .eyebrow { display: none; }
+.noel-hero { --noel-h: clamp(110px, 12vw, 150px); }
+.noel-hero .hero-inner { padding-bottom: var(--noel-h); }
+.noel-paysage { position: absolute; left: 0; bottom: -1px; right: 0; height: var(--noel-h); background: url("/img/paysage-fetes.webp?v=4") repeat-x left calc(50vw - var(--noel-h) * 3.58) bottom / auto 100%; z-index: 1; pointer-events: none; }
+.noel-hero .hero-inner { position: relative; z-index: 2; }
+.noel-hero .scroll-cue { display: none; }

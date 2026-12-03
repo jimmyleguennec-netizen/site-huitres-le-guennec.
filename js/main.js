@@ -97,12 +97,6 @@
     } else if (cle === "2026-12-25" || cle === "2027-01-01") {
       t.textContent = "Fermé aujourd'hui, " + (cle === "2026-12-25" ? "25 décembre 2026" : "1er janvier 2027");
     }
-    if (cle >= "2026-12-01" && cle <= "2027-01-03") {
-      var p = document.createElement("p");
-      p.className = "hero-market-line noel-actions";
-      p.innerHTML = '<a href="tel:0661737423">Appeler Frédéric</a> <a href="tel:0782457353">Appeler Jimmy</a> <a href="/fetes">Dates des fêtes</a>';
-      document.getElementById("hero-market-pill").appendChild(p);
-    }
   })();
 
   /* ---------- En-tête : fond au scroll ---------- */

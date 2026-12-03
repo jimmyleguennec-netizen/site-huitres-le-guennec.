@@ -30,15 +30,4 @@
 .fetes-texte .btn { margin: .25rem; }
 .noel-voeux + h1 { margin-top: 0; }
 .presse-hero-inner > .noel-voeux { width: min(55%, 240px); margin-top: 2.5rem; }
-.noel-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: .5rem; }
-.noel-actions a { padding: .45rem .8rem; border-radius: 999px; border: 1px solid #C6A557; font-size: .8rem; font-weight: 700; color: #fff; }
-.noel-actions a:first-child { background: #c9974f; color: #12303F; }
 .fetes-fermeture { display: inline-block; border: 1px solid #C6A557; border-radius: 999px; padding: .35rem .9rem; font-weight: 700; }
-.fetes-appel { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 55; justify-content: center; }
-@media (min-width: 800px) { .fetes-appel { display: none; } }
-@media (max-width: 799px) { .page-fetes { padding-bottom: 80px; } .page-fetes .noel-bandeau, .page-fetes .google-float-badge { display: none; } .page-fetes .back-to-top { bottom: 90px; } }
-.noel-actions a:nth-child(2) { background: #c9974f; color: #12303F; }
-.fetes-duo { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
-div.fetes-appel { display: flex; gap: 8px; }
-div.fetes-appel .btn { flex: 1; justify-content: center; padding-left: .5rem; padding-right: .5rem; }
-@media (min-width: 800px) { div.fetes-appel { display: none; } }

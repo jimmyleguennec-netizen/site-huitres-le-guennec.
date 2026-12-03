@@ -52,7 +52,16 @@
       return parseInt(m[1], 10) * 60 + (m[2] ? parseInt(m[2], 10) : 0);
     }
     var parisNow = getParisNow();
-    var today = heroCreneaux.filter(function (c) { return c.day === parisNow.day; })[0];
+    /* Dates particulières des fêtes (remplacent la grille hebdomadaire). */
+    var veille = { lieu: "Marchés des fêtes (voir nos dates)", start: "8h30", end: "13h" };
+    var exceptions = { "2026-12-24": veille, "2026-12-31": veille, "2026-12-25": null, "2027-01-01": null };
+    function creneau(offset) {
+      var cle = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date(Date.now() + offset * 86400000));
+      if (cle in exceptions) return exceptions[cle];
+      var jour = (parisNow.day + offset) % 7;
+      return heroCreneaux.filter(function (c) { return c.day === jour; })[0];
+    }
+    var today = creneau(0);
     var isOpen = today && parisNow.minutes >= heureToMinutes(today.start) && parisNow.minutes < heureToMinutes(today.end);
     if (isOpen) {
       heroMarketText.textContent = "Aujourd'hui : " + today.lieu + " (ouvert jusqu'à " + today.end + ")";
@@ -61,7 +70,7 @@
       var next = null;
       for (var offset = 0; offset < 7 && !next; offset++) {
         var d = (parisNow.day + offset) % 7;
-        var c = heroCreneaux.filter(function (item) { return item.day === d; })[0];
+        var c = creneau(offset);
         if (!c) continue;
         if (offset === 0 && heureToMinutes(c.start) <= parisNow.minutes) continue;
         next = { c: c, day: d };
